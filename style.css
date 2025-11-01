@@ -1,0 +1,43 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+#photos {
+    margin-top: 40px;
+}
+
+.pic {
+    width: 200px;
+    margin: 20px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.pic:hover {
+    transform: scale(1.1);
+}
+
+#videoContainer {
+    display: none;
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+#video {
+    width: 100%;
+}
+
+#textOverlay {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    color: red;
+    font-size: 45px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px black;
+}
